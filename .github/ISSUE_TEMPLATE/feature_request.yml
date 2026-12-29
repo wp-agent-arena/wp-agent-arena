@@ -1,0 +1,58 @@
+name: Feature Request
+description: Propose an improvement or new capability.
+title: '[Feature]: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We welcome thoughtful feature proposals.
+        Please explain the problem before suggesting an implementation.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What problem should this feature solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed solution
+      description: Describe your proposed feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Related project area
+      options:
+        - Core Architecture
+        - Agent Integration
+        - WordPress Runtime
+        - Scenario Engine
+        - Evaluation
+        - Security
+        - Reporting
+        - Developer Experience
+        - Community
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional context
+      description: Add examples, references or technical considerations.
+    validations:
+      required: false

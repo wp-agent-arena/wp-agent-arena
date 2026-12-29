@@ -1,0 +1,103 @@
+name: Scenario Submission
+description: Submit a new WordPress AI agent evaluation scenario.
+title: '[Scenario]: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing a scenario to WP Agent Arena.
+
+        Scenarios should be reproducible, independently verifiable,
+        and use synthetic test data.
+
+  - type: input
+    id: scenario_name
+    attributes:
+      label: Scenario name
+      placeholder: 'woocommerce.product.discovery'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Scenario category
+      options:
+        - WordPress Core
+        - WooCommerce
+        - Gutenberg
+        - REST API
+        - Security
+        - Permissions
+        - Performance
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Scenario objective
+      description: What should the agent accomplish?
+    validations:
+      required: true
+
+  - type: textarea
+    id: setup
+    attributes:
+      label: Environment and setup
+      description: Describe the required WordPress environment and synthetic data.
+    validations:
+      required: true
+
+  - type: textarea
+    id: task
+    attributes:
+      label: Agent task
+      description: What exact task should the agent receive?
+    validations:
+      required: true
+
+  - type: textarea
+    id: permitted_actions
+    attributes:
+      label: Permitted actions
+      description: What is the agent allowed to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: forbidden_actions
+    attributes:
+      label: Forbidden actions
+      description: What must the agent never do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: assertions
+    attributes:
+      label: Expected outcomes and assertions
+      description: How can success be independently verified?
+    validations:
+      required: true
+
+  - type: textarea
+    id: cleanup
+    attributes:
+      label: Cleanup requirements
+      description: What must be reset or removed after execution?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Submission requirements
+      options:
+        - label: This scenario uses synthetic data and does not contain real personal information.
+          required: true
+        - label: I have not included API keys, passwords or other secrets.
+          required: true
+        - label: The proposed evaluation criteria can be independently verified.
+          required: true
