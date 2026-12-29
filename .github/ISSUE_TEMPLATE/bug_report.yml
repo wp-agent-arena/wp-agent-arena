@@ -1,0 +1,73 @@
+name: Bug Report
+description: Report a reproducible problem in WP Agent Arena.
+title: '[Bug]: '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug.
+        Please provide enough information to reproduce the issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: WP Agent Arena version
+      placeholder: '0.1.0-alpha.0'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected component
+      options:
+        - Core
+        - CLI
+        - Contracts
+        - Scenario Engine
+        - Agent Adapter
+        - WordPress Runtime
+        - Evaluator
+        - Safety Engine
+        - Reporter
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug description
+      description: Explain what happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Provide exact reproduction steps.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment information
+      description: Include OS, Node.js, npm and relevant runtime versions.
+    validations:
+      required: true
